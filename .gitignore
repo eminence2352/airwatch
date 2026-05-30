@@ -1,0 +1,17 @@
+# Large model files — run prepare_data.py + train_model.py to regenerate
+model_files/model.pkl
+model_files/scaler.pkl
+model_files/X_train.npy
+model_files/X_test.npy
+model_files/y_train.npy
+model_files/y_test.npy
+
+# Dataset — too large for GitHub
+dhaka_air_quality_2000_2025.csv
+
+# Python
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
