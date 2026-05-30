@@ -1,0 +1,17 @@
+[
+  "PM2.5",
+  "PM10",
+  "O3",
+  "NO2",
+  "SO2",
+  "CO",
+  "Temperature",
+  "Humidity",
+  "Wind_Speed",
+  "Pressure",
+  "hour_sin",
+  "hour_cos",
+  "month_sin",
+  "month_cos",
+  "is_weekend"
+]
